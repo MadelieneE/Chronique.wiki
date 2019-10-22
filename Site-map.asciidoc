@@ -1,0 +1,12 @@
+**Pages **
+
+* Loading Page
+* Landing - Shop 
+* About 
+* Blog 
+* Contact 
+
+**Pop-ups **
+
+* Cart 
+* Checkout
