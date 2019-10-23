@@ -1,1 +1,8 @@
-coming soon 
+GitHub (Task management and research)
+Slack (communication)
+Google Hangouts (Besides class we could used to google hangouts to hold online meetings)
+Google Drive (important documents: research) 
+Webflow (Website Builder)
+New GnattPro.com (team shared Gnatt Chart and Time managment) 
+Asana (Task/Project management)
+Clockify (Time Management)
